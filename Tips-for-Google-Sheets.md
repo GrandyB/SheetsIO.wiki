@@ -86,4 +86,5 @@ Once added, click the three dots on the new drawing and assign the macro script 
 ![Button drawing](https://github.com/GrandyB/SheetsIO/blob/master/.github/WIKI_IMAGES/wiki-macro-assignment.png)
 
 Click the button, and the two items will switch places!
-Can create any manner of macro that you wish, including setting default/original values which is another I find particularly useful
+
+Can create any manner of macro that you wish, including setting default/original values which is another I find particularly useful.
