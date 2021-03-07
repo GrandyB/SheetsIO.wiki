@@ -2,10 +2,10 @@
 Encountering issues? Hopefully the system is providing error message(s) in the UI, if not, check the `/logs` folder!
 
 ## "Java has not been found on your computer."
-First of all, make sure you have [Java](https://java.com/en/download/) installed.
-If you're sure you have Java but you still get the error, ensure that you have it on your system's PATH variable - there's numerous guides out there on how to do this, but here's [one of them](https://kingluddite.com/tools/how-do-i-add-java-to-my-windows-path) - worthwhile to restart your machine afterwards too.
+First of all, make sure you have [Java](https://java.com/en/download/) installed, and if at any point it asks if you want Java on your system PATH, agree to it!
+If you're sure you have Java but you still get the error, ensure that you have it on your system's PATH variable, or one of JAVA_HOME/JRE_PATH/JDK_PATH environment variables are set, as this is what the SheetsIO.exe looks for when launching. There's numerous guides out there on how add variables to your path, but here's [one of them](https://kingluddite.com/tools/how-do-i-add-java-to-my-windows-path) - worthwhile to restart your machine afterwards too. If you want to find out where you currently have Java installed, easiest way is to search for Java in your start menu/programs, and right click -> properties on one of the Java results to see where it is stored. 
 
-If neither of those things work, each release of SheetsIO contains an accompanying `.jar` file and `startJar.bat`. Run `startJar.bat` - it will open up the SheetsIO jar within that folder with the logging parameter added; if you just run the `.jar` file straight, it won't log by default.
+One other thing to try would be using the accompanying `.jar` file rather than the `.exe`. Each release of SheetsIO contains an accompanying `.jar` file and `startJar.bat`. Run `startJar.bat` - it will open up the SheetsIO jar within that folder with the logging parameter added; if you just run the `.jar` file straight, it won't log by default.
 
 ## JsonSyntaxException / MalformedJsonException 
 e.g. **com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated array at line 14 column 4 path $.cells[7]**
