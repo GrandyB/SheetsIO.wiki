@@ -7,6 +7,14 @@ If you're sure you have Java but you still get the error, ensure that you have i
 
 One other thing to try would be using the accompanying `.jar` file rather than the `.exe`. Each release of SheetsIO contains an accompanying `.jar` file and `startJar.bat`. Run `startJar.bat` - it will open up the SheetsIO jar within that folder with the logging parameter added; if you just run the `.jar` file straight, it won't log by default.
 
+## "Unable to find application.Main"
+This seems to be an issue with the way SheetsIO releases are packaged.
+The latest versions of Java do not package JavaFX by default, and SheetsIO is not packaging that currently.
+Changes will be made to do this in the future but requires further tweaks before releasing.
+
+For the moment, you can get a repackaged jar for 0.7.2 here, which you can easily run using the .bat file that has been in the folder with all recent releases:
+https://drive.google.com/file/d/1Yi6Mh03Vx3jUu7GjOFg36e42PkP66lES/view?usp=sharing
+
 ## JsonSyntaxException / MalformedJsonException 
 e.g. **com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Unterminated array at line 14 column 4 path $.cells[7]**
 
