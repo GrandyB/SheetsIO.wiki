@@ -94,3 +94,14 @@ Remember to change `"spreadsheetId"` with the ID of your copy, and ensure your c
 	]
 }
 ```
+
+# Output
+Here's an example of how you might arrange the above...
+Casters scene:
+![Casters](https://i.imgur.com/3zBCABZ.png)
+
+Pick and ban scene:
+![Pick and ban](https://i.imgur.com/wRiBqJs.png)
+
+Team composition screen:
+![Team 1 screen](https://i.imgur.com/nIO7XGz.png)
