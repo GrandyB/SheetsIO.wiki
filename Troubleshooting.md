@@ -35,5 +35,12 @@ e.g. if your config is `{ "cell": "A1", "name": "anImage", "fileExtension": "png
 
 `no protocol: #N/A` is a common one, as `#N/A` is sheets' common lookup error that it puts in the cell. In Google Sheets, you can add error handling to cases like these, e.g. `=IFNA(VLOOKUP_HERE,)` - this way, if the lookup returns nothing, it uses the second parameter (and leaves the cell empty instead of putting `#N/A` in there).
 
+## "Unable to parse response from Google - expected json but received the following"
+
+This error suggests that our call to the Google API has gone awry. This suggests your config has an invalid value. Check that:
+
+- Your `spreadsheetId` is one complete string, with no superfluous parts (see [Readme](https://github.com/GrandyB/SheetsIO#spreadsheetid) for guidance)
+- Your `worksheetName` has no forward slashes (issue [#45](https://github.com/GrandyB/SheetsIO/issues/45))
+
 # Something else?
 Report any recurring bugs (with log files) in the [issues tab](https://github.com/GrandyB/SheetsIO/issues), or contact me on Discord (Grandy#0243) or [Twitter](https://twitter.com/GrandyB93).
