@@ -42,5 +42,11 @@ This error suggests that our call to the Google API has gone awry. This suggests
 - Your `spreadsheetId` is one complete string, with no superfluous parts (see [Readme](https://github.com/GrandyB/SheetsIO#spreadsheetid) for guidance)
 - Your `worksheetName` has no forward slashes (issue [#45](https://github.com/GrandyB/SheetsIO/issues/45))
 
+# `application.models.json.GoogleSheetsResponse.getMutatedRowColumnData(GoogleSheetsResponse.java:48)`
+
+This error suggests the Google Sheets API was happy with the request and provided a response, but was lacking any values.
+This may suggest that there is something wrong with what spreadsheet range it thought we were asking for.
+In the case this was found, the tab name resembled a cell reference which confused the API, so if your tab sheet name is e.g. `P1` - change it to something else.
+
 # Something else?
 Report any recurring bugs (with log files) in the [issues tab](https://github.com/GrandyB/SheetsIO/issues), or contact me on Discord (Grandy#0243) or [Twitter](https://twitter.com/GrandyB93).
